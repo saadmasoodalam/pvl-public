@@ -9,11 +9,16 @@
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Historical research retrospective of the 2026-11-03 milestone. Consolidates numerical validation history and limitations; retains September result without a new experiment. Historical dates describe research activity, not earlier publication. Confidential laboratory design and implementation are withheld. Copyright © 2026 Saad Masood. All rights reserved. Manual deposit: select and verify the custom rights statement before publication. Copyright © 2026 Saad Masood. All rights reserved. Manual deposit: select and verify the custom rights statement before publication.",
+  "description": "<p>Portal Virtual Laboratory (PVL) is an independent computational physics research initiative focused on scientific simulation, numerical verification and evidence-preserving experimentation. It investigates reliable numerical baselines for electromagnetic and thermal modeling while separating established physics from exploratory hypotheses.</p><p>This retrospective documents the consolidated research milestone of 3 November 2026. It summarizes progression from analytical benchmark problems through three-dimensional finite-element modeling, numerical convergence studies and independent solver comparison. Earlier unsuccessful comparisons, conditioning and mesh investigations, and infrastructure limitations are retained as part of the research history.</p><p>The retained successful comparison of 6 September 2026 reports a five-probe difference of 1.214579% against a predetermined 5% limit and a center-probe difference of 1.786851% against a predetermined 3% limit. The November consolidation is not a new experiment. These author-reported findings establish bounded numerical agreement, not physical validation or evidence of novel physical effects. Confidential geometry, private implementation and unpublished hypothesis mechanisms are excluded.</p><p>Technical criticism, prior-art references and collaboration are welcome through <a href=\"https://github.com/saadmasoodalam/pvl-public/discussions\">PVL GitHub Discussions</a>.</p><p>Copyright © 2026 Saad Masood. Public research documentation is licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). All rights not expressly granted are reserved. Confidential laboratory designs, unpublished research, private implementations and patent rights are not licensed. Third-party materials retain their applicable licenses.</p>",
   "keywords": [
     "Portal Virtual Laboratory",
     "computational physics",
-    "numerical verification"
+    "finite element method",
+    "electromagnetism",
+    "numerical verification",
+    "cross-solver comparison",
+    "scientific reproducibility"
   ],
-  "language": "eng"
+  "language": "eng",
+  "license": "cc-by-nc-nd-4.0"
 }
