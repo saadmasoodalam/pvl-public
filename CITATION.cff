@@ -1,15 +1,15 @@
 cff-version: 1.2.0
-title: "Portal Virtual Laboratory: numerical verification of an exploratory electromagnetic simulation"
+title: "Portal Virtual Laboratory: consolidated numerical experiment retrospective"
 message: "Cite this research report; update to the verified version DOI after archival."
 authors:
   - family-names: Masood
     given-names: Saad
     orcid: "https://orcid.org/0009-0005-0796-7198"
-version: "historical-milestone-2026-09-06"
+version: "research-consolidation-2026-11-03"
 repository-code: "https://github.com/saadmasoodalam/pvl-public"
 preferred-citation:
   type: report
-  title: "Portal Virtual Laboratory: numerical verification of an exploratory electromagnetic simulation"
+  title: "Portal Virtual Laboratory: consolidated numerical experiment retrospective"
   authors:
     - family-names: Masood
       given-names: Saad

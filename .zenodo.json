@@ -1,6 +1,6 @@
 {
-  "title": "Portal Virtual Laboratory: numerical verification of an exploratory electromagnetic simulation",
-  "version": "historical-milestone-2026-09-06",
+  "title": "Portal Virtual Laboratory: consolidated numerical experiment retrospective",
+  "version": "research-consolidation-2026-11-03",
   "upload_type": "publication",
   "publication_type": "report",
   "creators": [
@@ -9,7 +9,7 @@
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Historical research retrospective of the 2026-09-06 milestone. Bounded cross-solver numerical agreement; no physical validation. Historical dates describe research activity, not earlier publication. Confidential laboratory design and implementation are withheld.",
+  "description": "Historical research retrospective of the 2026-11-03 milestone. Consolidates numerical validation history and limitations; retains September result without a new experiment. Historical dates describe research activity, not earlier publication. Confidential laboratory design and implementation are withheld.",
   "keywords": [
     "Portal Virtual Laboratory",
     "computational physics",

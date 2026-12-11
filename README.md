@@ -23,3 +23,5 @@ All rights reserved unless explicitly licensed. No private source code or licens
 ## Historical research record
 
 [6 September 2026 — numerical verification](RESEARCH-REPORT.md). Zenodo archive pending.
+
+[3 November 2026 — consolidated experiment retrospective](RESEARCH-CONSOLIDATION.md). Zenodo archive pending.
