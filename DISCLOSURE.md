@@ -1,0 +1,3 @@
+# Disclosure boundary
+
+This documentation-only repository contains approved research introductions and, when separately reviewed, public-safe findings. The private laboratory, source code, experimental geometry, material/excitation configurations, unpublished hypotheses, mechanisms, detailed experiment artifacts and internal history are not released. Controlled review is case-by-case and requires owner approval. Do not request or disclose confidential implementation details in public discussions. Numerical agreement does not establish a physical effect, physical validation, or biological safety. Publication is not a grant of patent or implementation rights. Review patent-sensitive disclosures and licensing before release.

@@ -1,0 +1,17 @@
+{
+  "title": "Portal Virtual Laboratory — Public Research Overview",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "creators": [
+    {
+      "name": "Masood, Saad",
+      "orcid": "0009-0005-0796-7198"
+    }
+  ],
+  "description": "Public research overview of ongoing independent research into computational physics, scientific simulation and numerical verification. Confidential laboratory design and implementation are not included. Publication requires review and selection of license.",
+  "keywords": [
+    "Portal Virtual Laboratory",
+    "computational physics",
+    "numerical verification"
+  ]
+}

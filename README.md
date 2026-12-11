@@ -1,2 +1,21 @@
-# pvl-public
-Portal Virtual Laboratory (PVL) — independent research into computational physics, scientific simulation and numerical verification by Saad Masood.
+# Portal Virtual Laboratory (PVL)
+
+Independent research by **Saad Masood** · [ORCID](https://orcid.org/0009-0005-0796-7198)
+
+PVL investigates computational physics, scientific simulation and numerical verification. The research emphasizes ordinary-physics baselines, numerical convergence, comparison of independent solver implementations and preservation of experiment evidence. Numerical agreement is distinct from physical validation or evidence for a novel physical effect.
+
+## Participate
+
+[GitHub Discussions](https://github.com/saadmasoodalam/pvl-public/discussions) is the primary public channel for technical criticism, numerical-method questions, prior art and research collaboration. For confidential inquiries see [CONTACT.md](CONTACT.md).
+
+## Research status
+
+Research and development are ongoing. This documentation-only repository does not provide the private laboratory implementation, experimental geometry or unpublished hypothesis mechanisms. Reviewed reports will distinguish numerical findings, limitations and untested hypotheses. No Zenodo DOI has been assigned to this overview.
+
+See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) and [citation metadata](CITATION.cff).
+
+## Related research
+
+[UBL](https://github.com/saadmasoodalam/ubl-public) · [USE](https://github.com/saadmasoodalam/use-public) · [UIN](https://github.com/saadmasoodalam/uin-public)
+
+All rights reserved unless explicitly licensed. No private source code or license to underlying inventions is provided by this repository.
