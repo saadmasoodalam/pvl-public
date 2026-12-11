@@ -6,6 +6,7 @@ authors:
     given-names: Saad
     orcid: "https://orcid.org/0009-0005-0796-7198"
 version: "historical-milestone-2026-09-06"
+license: CC-BY-NC-ND-4.0
 repository-code: "https://github.com/saadmasoodalam/pvl-public"
 preferred-citation:
   type: report

@@ -9,11 +9,16 @@
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Historical research retrospective of the 2026-09-06 milestone. Bounded cross-solver numerical agreement; no physical validation. Historical dates describe research activity, not earlier publication. Confidential laboratory design and implementation are withheld. Copyright © 2026 Saad Masood. All rights reserved. Manual deposit: select and verify the custom rights statement before publication.",
+  "description": "<p>Portal Virtual Laboratory (PVL) is an independent computational physics research initiative focused on scientific simulation, numerical verification and evidence-preserving experimentation. It investigates reliable numerical baselines for electromagnetic and thermal modeling, emphasizing convergence, controlled comparisons and the separation of established physics from exploratory hypotheses.</p><p>This inaugural retrospective documents the 6 September 2026 numerical verification milestone. Independent GetDP and FEniCSx numerical routes evaluated the same bounded linear DC magnetostatic problem against predetermined acceptance limits. The reported five-probe difference was 1.214579% (limit 5%), and the center-probe difference was 1.786851% (limit 3%). Both passed. These author-reported results establish numerical agreement for the tested model, not physical validation or evidence of novel physical effects.</p><p>The archive preserves the research milestone and its limitations without releasing confidential laboratory geometry, implementation or unpublished hypothesis mechanisms. External reproduction of the exact model is not possible from this documentation alone. The original research milestone predates the public archive.</p><p>Technical criticism, prior-art references and collaboration are welcome through <a href=\"https://github.com/saadmasoodalam/pvl-public/discussions\">PVL GitHub Discussions</a>.</p><p>Copyright © 2026 Saad Masood. Public research documentation is licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). All rights not expressly granted are reserved. Confidential laboratory designs, unpublished research, private implementations and patent rights are not licensed. Third-party materials retain their applicable licenses.</p>",
   "keywords": [
     "Portal Virtual Laboratory",
     "computational physics",
-    "numerical verification"
+    "finite element method",
+    "electromagnetism",
+    "numerical verification",
+    "cross-solver comparison",
+    "scientific reproducibility"
   ],
-  "language": "eng"
+  "language": "eng",
+  "license": "cc-by-nc-nd-4.0"
 }
