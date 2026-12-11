@@ -10,7 +10,7 @@ PVL investigates computational physics, scientific simulation and numerical veri
 
 ## Research status
 
-Research and development are ongoing. This documentation-only repository does not provide the private laboratory implementation, experimental geometry or unpublished hypothesis mechanisms. Reviewed reports will distinguish numerical findings, limitations and untested hypotheses. No Zenodo DOI has been assigned to this overview.
+Research and development are ongoing. This documentation-only repository does not provide the private laboratory implementation, experimental geometry or unpublished hypothesis mechanisms. The public reports distinguish numerical findings, limitations and untested hypotheses. No Zenodo DOI has been assigned to this overview.
 
 See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) and [citation metadata](CITATION.cff).
 
@@ -19,3 +19,7 @@ See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) a
 [UBL](https://github.com/saadmasoodalam/ubl-public) · [USE](https://github.com/saadmasoodalam/use-public) · [UIN](https://github.com/saadmasoodalam/uin-public)
 
 All rights reserved unless explicitly licensed. No private source code or license to underlying inventions is provided by this repository.
+
+## Historical research record
+
+[6 September 2026 — numerical verification](RESEARCH-REPORT.md). Zenodo archive pending.

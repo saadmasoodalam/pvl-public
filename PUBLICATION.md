@@ -1,3 +1,7 @@
-# Publication plan
+# Publication checkpoint
 
-Status: initial public communication space; no Zenodo deposit or DOI is asserted. Prepare a public-safe historical numerical-verification report from dated project evidence, distinguishing original experiment and milestone dates from the actual first public publication date. Report scope, failed comparisons and infrastructure limitations without disclosing the confidential laboratory configuration. Treat numerical agreement as numerical evidence only, not physical validation or confirmation of the hypothesis. Obtain author approval of exact content and license before publishing a tagged release or Zenodo deposit. Use linked versions for substantive future advances and verify assigned DOI before updating citation metadata. Never backdate previously unpublished material.
+Historical milestone: 2026-09-06.
+Proposed GitHub tag: `historical-milestone-2026-09-06`.
+Publication date: actual first public availability, not historical milestone date.
+
+Tagged release and Zenodo record remain pending. No DOI assigned. No reuse license has been granted. Author must approve the license before automatic archival or manual deposit; Zenodo defaults to CC BY 4.0. Do not silently accept that default. Preserve assigned version and concept DOIs in citation metadata. Do not include private source, geometry, confidential architecture or raw evidence.

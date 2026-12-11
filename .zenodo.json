@@ -1,17 +1,19 @@
 {
-  "title": "Portal Virtual Laboratory — Public Research Overview",
+  "title": "Portal Virtual Laboratory: numerical verification of an exploratory electromagnetic simulation",
+  "version": "historical-milestone-2026-09-06",
   "upload_type": "publication",
-  "publication_type": "other",
+  "publication_type": "report",
   "creators": [
     {
       "name": "Masood, Saad",
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Public research overview of ongoing independent research into computational physics, scientific simulation and numerical verification. Confidential laboratory design and implementation are not included. Publication requires review and selection of license.",
+  "description": "Historical research retrospective of the 2026-09-06 milestone. Bounded cross-solver numerical agreement; no physical validation. Historical dates describe research activity, not earlier publication. Confidential laboratory design and implementation are withheld.",
   "keywords": [
     "Portal Virtual Laboratory",
     "computational physics",
     "numerical verification"
-  ]
+  ],
+  "language": "eng"
 }
