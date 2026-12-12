@@ -23,3 +23,7 @@ The evidence is numerical agreement in a bounded exploratory problem. No physica
 [Public research discussions](https://github.com/saadmasoodalam/pvl-public/discussions) · Confidential inquiries: dadastore.co@gmail.com.
 
 Copyright © 2026 Saad Masood. Public research documentation is licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). All rights not expressly granted are reserved. Confidential laboratory designs, unpublished research, private implementations and patent rights are not licensed. Third-party materials retain their applicable licenses. Not independently peer reviewed. No DOI assigned yet.
+
+## Previous archived milestone
+
+Masood, S. (2026). Portal Virtual Laboratory: numerical verification of an exploratory electromagnetic simulation. Zenodo. https://doi.org/10.5281/zenodo.25109593
