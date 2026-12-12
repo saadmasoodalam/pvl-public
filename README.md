@@ -26,4 +26,4 @@ Copyright © 2026 Saad Masood. [CC BY-NC-ND 4.0 for public research documentatio
 
 [6 September 2026 — numerical verification](RESEARCH-REPORT.md). [Version DOI](https://doi.org/10.5281/zenodo.25109593) · [Concept DOI](https://doi.org/10.5281/zenodo.25109592). Published 12 December 2026.
 
-[3 November 2026 — consolidated experiment retrospective](RESEARCH-CONSOLIDATION.md). Zenodo archive pending.
+[3 November 2026 — consolidated experiment retrospective](RESEARCH-CONSOLIDATION.md). [Version DOI](https://doi.org/10.5281/zenodo.25109723). Published 12 December 2026.

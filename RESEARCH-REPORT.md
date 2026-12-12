@@ -2,7 +2,7 @@
 
 **Saad Masood** · [ORCID 0009-0005-0796-7198](https://orcid.org/0009-0005-0796-7198)
 
-Historical milestone: **6 September 2026**. Retrospective public report prepared 12 December 2026 (Asia/Karachi). The historical date is not the first public publication date. No DOI has been assigned yet.
+Historical milestone: **6 September 2026**. Retrospective public report prepared 12 December 2026 (Asia/Karachi). The historical date is not the first public publication date. Archived report: https://doi.org/10.5281/zenodo.25109593.
 
 ## Abstract
 
