@@ -6,6 +6,10 @@ Independent research by **Saad Masood** · [ORCID](https://orcid.org/0009-0005-0
 
 PVL investigates computational physics, scientific simulation and numerical verification. The research emphasizes ordinary-physics baselines, numerical convergence, comparison of independent solver implementations and preservation of experiment evidence. Numerical agreement is distinct from physical validation or evidence for a novel physical effect.
 
+## Support independent research
+
+If you find this work useful, you can [support Saad Masood's independent research on Patreon](https://www.patreon.com/cw/SaadMasoodAlam). Voluntary contributions help sustain development, computing resources, testing and research publication. Existing public research remains accessible; support does not confer ownership, decision-making authority or access to private intellectual property.
+
 ## Participate
 
 [GitHub Discussions](https://github.com/saadmasoodalam/pvl-public/discussions) is the primary public channel for technical criticism, numerical-method questions, prior art and research collaboration. For confidential inquiries see [CONTACT.md](CONTACT.md).
